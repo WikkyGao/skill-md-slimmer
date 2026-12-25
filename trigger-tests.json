@@ -1,0 +1,14 @@
+[
+  {"query": "帮我把这个技能的 SKILL.md 精简一下，删掉重复的规则", "should_trigger": true},
+  {"query": "这个 skill 的正文太长了，给我做个 skill 瘦身，最好删一半", "should_trigger": true},
+  {"query": "把 prototype-designer 的强规则合并成一张表，每条配一个正例和反例", "should_trigger": true},
+  {"query": "SKILL.md 里同一条门禁写了三遍，帮我合并成单一权威表述", "should_trigger": true},
+  {"query": "精简技能文档：先量基线，把长示例挪到 references，再给我前后对比报告", "should_trigger": true},
+  {"query": "用 skill 精简师把这份 SKILL.md 正文瘦身，保留触发词和硬性门禁", "should_trigger": true},
+  {"query": "用 darwin-skill 给这个技能打分并做对照实跑，看优化后有没有变好", "should_trigger": false},
+  {"query": "帮我从零新建一个处理 Excel 的技能", "should_trigger": false},
+  {"query": "精简一下这段 Python 代码，去掉重复逻辑", "should_trigger": false},
+  {"query": "把这篇公众号文章精简到 1000 字", "should_trigger": false},
+  {"query": "检查这个技能的触发词有没有漏，补几条 eval 提示词", "should_trigger": false},
+  {"query": "发布这个技能到 skillhub 并更新所有 Agent 的安装副本", "should_trigger": false}
+]
